@@ -1,0 +1,18 @@
+The architecture of Analog3 synth system is illustrated as below.
+
+![](https://dl.dropboxusercontent.com/u/26029789/analog3/a3_architecture.svg)
+
+Core of the system is NetSynth. This component provides view of synthesizer modules. NetSynth provides two types of images of components; physical and logical.  A physical component image is a direct translation of a hardware controller.  A hardware controller has its module descriptor that represents control parameters of it.  Each parameter is directly mapped into a parameter in a physical component image.  An example of physical component is 'LFO'.  An LFO hardware controller has frequency and output waveform as parameters.  Corresponding physical component image also has frequency and waveform parameters.
+
+Parameters in logical components are defined in a different way.  A logical component parameter has links to physical parameters and modify them by a single parameters, namely logical parameter value.  A simple use case of logical parameters is a polyphonic setup.  When you make a four voice setup, you need four oscillators.  Each oscillator has a frequency parameter.  When you control "frequency" of this collection of oscillators, all parameters have to be modified in synchronous manner by a single control parameter.  A logical component/parameter is useful here.  You can define such a control parameter as follows:
+
+    logical_osc.freq = {
+        physical_osc_1.freq = value;
+        physical_osc_2.freq = value;
+        physical_osc_3.freq = value;
+        physical_osc_4.freq = value;
+    };
+
+The NetSynth is a server and does not have any capability of initiating parameter modifications.  Instead, it provides methods for parameter reads/writes that are called by front-end processors.
+
+Front-end processors are user interfaces for "playing" synthesizer.  These are "synth panels" in short.
