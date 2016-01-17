@@ -16,3 +16,5 @@ Parameters in logical components are defined in a different way.  A logical comp
 The NetSynth is a server and does not have any capability of initiating parameter modifications.  Instead, it provides methods for parameter reads/writes that are called by front-end processors.
 
 Front-end processors are user interfaces for "playing" synthesizer.  These are "synth panels" in short.
+
+Notify server is used for keeping viewers updated.  Viewers subscribe for parameters they are interested in.  NetSynth publishes a parameter change for the notify server.  The notify server then sends notifications to the subscribers of the parameter/topic.
