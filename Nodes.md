@@ -15,7 +15,7 @@ Here is an example model description of a MIDI Gateway module:
   "child_nodes": [{
     "node_type": "Switch",
     "node_name": "MIDI Channel",
-    "node_number": 1,
+    "component_number": 1,
     "options": [
       "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"
     ],
@@ -23,7 +23,7 @@ Here is an example model description of a MIDI Gateway module:
   }, {
     "node_type": "Switch",
     "node_name": "Voices",
-    "node_number": 2,
+    "component_number": 2,
     "options": [
       "1", "2", "4"
     ],
@@ -31,7 +31,7 @@ Here is an example model description of a MIDI Gateway module:
   }, {
     "node_type": "Switch",
     "node_name": "Retrigger",
-    "node_number": 3,
+    "component_number": 3,
     "initial_value": 0
   }]
 }
