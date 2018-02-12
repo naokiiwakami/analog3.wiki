@@ -8,7 +8,7 @@ Here is an example model description of a MIDI Gateway module:
 {
   "node_type": "Module",
   "node_name": "MIDI Gateway",
-  "node_number": 0,
+  "component_number": 0,
   "model_name": "a3.midigw.000",
   "model_id": 1,
   "channel": "can",
