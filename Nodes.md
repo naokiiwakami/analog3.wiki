@@ -55,11 +55,11 @@ and so on
 
 Following properties are common metadata for any types of nodes.
 
-| Property Name | Type   | Model Parameter? | Description                                                  | Possible Values      | Default                   |
-| ------------- | ------ | ---------------- | ------------------------------------------------------------ | -------------------- | ------------------------- |
-| node_type     | string | required         | Type of the node.                                            | Module, Knob, Switch | n/a                       |
-| node_name     | string | required         | Name of the node.                                            | any string           | n/a                       |
-|               | uint8  | required         | sub address under a module, node number of a module is always 0. The value must be unique in the module the node belongs to. | 0 to 255             | n/a                       |
-| channel       | string | optional         | Access channel to implementation                             | can, TBD             | inherits parent's channel |
-| initial_value | uint16 | optional         | Every node has zero or one value. This property sets the initial value. | 0 to 65535           | 0                         |
-| value         | uint16 | no               |                                                              |                      |                           |
+| Property Name    | Type   | Model Parameter? | Description                                                  | Possible Values      | Default                   |
+| ---------------- | ------ | ---------------- | ------------------------------------------------------------ | -------------------- | ------------------------- |
+| node_type        | string | required         | Type of the node.                                            | Module, Knob, Switch | n/a                       |
+| node_name        | string | required         | Name of the node.                                            | any string           | n/a                       |
+| component_number | uint8  | required         | sub address under a module, component number of a module is always 0. The value must be unique in the module the node belongs to. | 0 to 255             | n/a                       |
+| channel          | string | optional         | Access channel to implementation                             | can, TBD             | inherits parent's channel |
+| initial_value    | uint16 | optional         | Every node has zero or one value. This property sets the initial value. | 0 to 65535           | 0                         |
+| value            | uint16 | no               |                                                              |                      |                           |
