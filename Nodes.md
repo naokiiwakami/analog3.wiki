@@ -42,13 +42,13 @@ Here is an example model description of a MIDI Gateway module:
 
 There are several types of nodes as follows:
 
-- Module
+- Module  
   A module is a unit of functionality. It is either a reflection of a physical module or software-generated  image of a function. An instance of module has a unique instance ID that is used as an address in inter-module communication. For physical module, its CAN ID is used for the instance ID.
-- Knob
+- Knob  
   A knob is a parameter controller. It has one value and it is modifiable by external node.
-- Switch
+- Switch  
   Switch changes mode of functionality. In default, a switch has two options: on and off. Number of options can be increased by model definition. Each option has a name, so it can be used as a selector, too.
-- Output
+- Output  
 
 and so on
 
