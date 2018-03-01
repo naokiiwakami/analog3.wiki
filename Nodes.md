@@ -55,7 +55,7 @@ and so on
 ## Node Attributes
 ### Node Metadata
 
-Following attributes are common metadata for any types of nodes.
+Following attributes are metadata commonly used for any types of nodes.
 
 | Property Name    | Type   | Model Parameter? | Description                                                  | Possible Values      | Default                   |
 | ---------------- | ------ | ---------------- | ------------------------------------------------------------ | -------------------- | ------------------------- |
