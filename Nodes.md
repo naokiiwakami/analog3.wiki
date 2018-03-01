@@ -52,9 +52,10 @@ There are several types of nodes as follows:
 
 and so on
 
-## Common Metadata
+## Node Attributes
+### Node Metadata
 
-Following properties are common metadata for any types of nodes.
+Following attributes are common metadata for any types of nodes.
 
 | Property Name    | Type   | Model Parameter? | Description                                                  | Possible Values      | Default                   |
 | ---------------- | ------ | ---------------- | ------------------------------------------------------------ | -------------------- | ------------------------- |
@@ -64,3 +65,25 @@ Following properties are common metadata for any types of nodes.
 | channel          | string | optional         | Access channel to implementation                             | can, TBD             | inherits parent's channel |
 | initial_value    | uint16 | optional         | Every node has zero or one value. This property sets the initial value. | 0 to 65535           | 0                         |
 | value            | uint16 | no               |                                                              |                      |                           |
+
+### Module Specific Attributes
+
+| Property Name | Type   | Model Parameter ? | Description | Possible Value | Default |
+| ------------- | ----   | ----------------- | ----------- | -------------- | ------- |
+| model_name    | string | required | Name of the model    | any string     | n/a     |
+| model_id      | uint16 | required | Unique identifier that distinguishes the model | 0 to 65535 | n/a |
+
+### Knob Specific Attributes
+
+| Property Name | Type   | Model Parameter ? | Description | Possible Value | Default |
+| ------------- | ----   | ----------------- | ----------- | -------------- | ------- |
+| min_value     | uint16 | optional | minimum value              | any | 0     |
+| max_value     | uint16 | optional | maximum value              | any | 65535 |
+| offset        | uint16 | optional | value that represents '0'  | any | 0     |
+| scale         | uint16 | optional | number of value ticks that indicates '1' | any | 1 |
+
+### Switch Specific Attributes
+
+| Property Name | Type   | Model Parameter ? | Description | Possible Value | Default |
+| ------------- | ----   | ----------------- | ----------- | -------------- | ------- |
+| options     | string[] | optional | This attribute specifies number of options that the switch can choose and name of each option. | any array of strings | [ 'off', 'on' ] |
