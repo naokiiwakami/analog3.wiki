@@ -19,5 +19,5 @@ Even a VALUE\_CHANGE\_REQUEST sender won't receive change notification until it 
 | BIND_RESP            | sequence:uint8                              | Server    | Response for BIND                                       |
 | UNBIND               | sequence:uint8                              | Client    | Client unbind request                                   |
 | UNBIND_RESP          | sequence:uint8                              | Server    | Response for UNBIND                                     |
-| VALUE\_CHANGE\_REQ   | instance\_id:uint16 <br /> component\_number <br /> new\_value:uint16 | Client | Value change request  |
-| VALUE\_CHANGE\_NOTIF | instance\_id:uint16 <br /> component\_number <br /> new\_value:uint16 | Server | Notifies a value change to each bound client |
+| VALUE\_CHANGE\_REQ   | instance\_id:uint16 <br /> component\_number:uint8 <br /> new\_value:uint16 | Client | Value change request  |
+| VALUE\_CHANGE\_NOTIF | instance\_id:uint16 <br /> component\_number:uint8 <br /> new\_value:uint16 | Server | Notifies a value change to each bound client |
