@@ -86,5 +86,5 @@ Following attributes are metadata commonly used for any types of nodes.
 
 | Property Name | Type   | Model Parameter ? | Description | Possible Value | Default |
 | ------------- | ----   | ----------------- | ----------- | -------------- | ------- |
+| switch_type | enum     | required | Type of the switch | TOGGLE, MOMENTARY, ROTARY, SELECTOR | viewer automatically determines |
 | options     | string[] | optional | This attribute specifies number of options that the switch can choose and name of each option. | any array of strings | [ 'off', 'on' ] |
-| switch_type | string   | optional | Hint to viewer to indicate type of the switch | any string | viewer automatically determines |
