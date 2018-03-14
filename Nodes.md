@@ -62,7 +62,7 @@ Following attributes are metadata commonly used for any types of nodes.
 | node_type        | string | required         | Type of the node.                                            | Module, Knob, Switch | n/a                       |
 | node_name        | string | required         | Name of the node.                                            | any string           | n/a                       |
 | component_number | uint8  | required         | sub address under a module, component number of a module is always 0. The value must be unique in the module the node belongs to. | 0 to 255             | n/a                       |
-| channel          | string | optional         | Access channel to implementation                             | can, TBD             | inherits parent's channel |
+| channel          | enum   | optional         | Access channel to implementation                             | can, TBD             | inherits parent's channel |
 | initial_value    | uint16 | optional         | Every node has zero or one value. This property sets the initial value. | 0 to 65535           | 0                         |
 | value            | uint16 | no               |                                                              |                      |                           |
 
@@ -87,3 +87,4 @@ Following attributes are metadata commonly used for any types of nodes.
 | Property Name | Type   | Model Parameter ? | Description | Possible Value | Default |
 | ------------- | ----   | ----------------- | ----------- | -------------- | ------- |
 | options     | string[] | optional | This attribute specifies number of options that the switch can choose and name of each option. | any array of strings | [ 'off', 'on' ] |
+| switch_type | string   | optional | Hint to viewer to indicate type of the switch | any string | viewer automatically determines |
