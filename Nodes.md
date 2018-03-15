@@ -61,6 +61,7 @@ Following attributes are metadata commonly used for any types of nodes.
 | ---------------- | ------ | ---------------- | ------------------------------------------------------------ | -------------------- | ------------------------- |
 | node_type        | string | required         | Type of the node.                                            | Module, Knob, Switch | n/a                       |
 | node_name        | string | required         | Name of the node.                                            | any string           | n/a                       |
+| instance_id      | uint16 | no               | ID of an instance. A single instance ID is shared by components in a module. | TBD (10 bit?) | n/a |
 | component_number | uint8  | required         | sub address under a module, component number of a module is always 0. The value must be unique in the module the node belongs to. | 0 to 255             | n/a                       |
 | channel          | enum   | optional         | Access channel to implementation                             | can, TBD             | inherits parent's channel |
 | initial_value    | uint16 | optional         | Every node has zero or one value. This property sets the initial value. | 0 to 65535           | 0                         |
